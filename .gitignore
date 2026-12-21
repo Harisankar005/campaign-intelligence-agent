@@ -1,0 +1,41 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Runtime caches, checkpoints, quota state, logs, and demo artifacts
+.cache/
+code/.cache/
+demo_output/
+logs/
+*.log
+log.txt
+
+# Private hackathon datasets & submission artifacts (never commit)
+dataset/
+output.csv
+partial_output.csv
+submission-ready/
+submission-stage/
+agent-trace/
+*.zip
+code/evaluation/traces/
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
